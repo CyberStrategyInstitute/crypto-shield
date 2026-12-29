@@ -1,0 +1,459 @@
+{
+  "manifest_version": "1.0",
+  "guide": "assets/logo/README.md",
+  "framework_name": "CryptoSHIELD",
+  "publisher": "Cyber Strategy Institute",
+  "source_archive": {
+    "path": "assets/logo/cryptoshield-logo.zip",
+    "sha256": "5294b9e2cf019a2c100b54cd37072e99d3aa6ec305f111449aa4aa857bb0dcb4"
+  },
+  "default_mark": "assets/logo/svg/cryptoshield-mark-fullcolor.svg",
+  "default_icon": "assets/logo/svg/cryptoshield-icon-fullcolor.svg",
+  "recommended_alt_text": "CryptoSHIELD framework logo",
+  "framework_url": "https://github.com/CyberStrategyInstitute/crypto-shield",
+  "usage": {
+    "purpose": "Identify the CryptoSHIELD framework in descriptions, documentation, presentations, and resource lists.",
+    "preserve_original_artwork": true,
+    "prefer_svg_for_scaling": true,
+    "use_icon_for_compact_placement": true,
+    "identify_publisher": true,
+    "do_not_imply_endorsement_or_certification": true,
+    "license_reference": "LICENSE",
+    "logo_specific_license_notice_in_source_package": false
+  },
+  "asset_count": 48,
+  "assets": [
+    {
+      "path": "assets/logo/svg/cryptoshield-icon-dark-backed.svg",
+      "role": "icon",
+      "variant": "dark-backed",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "1d65c2170ff9301115862c6520ee731b97c46f1c414a2f929729d9eab968d2f9"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-icon-fullcolor.svg",
+      "role": "icon",
+      "variant": "fullcolor",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "5b1885b8a4e7adb4b3e28237d650784f32c67f7b7a514519ef7db019ad148934"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-icon-light-backed.svg",
+      "role": "icon",
+      "variant": "light-backed",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "822956cd1a8566fdcaaec2eb0e564bae2b875683121a89dff9a91a0bd7c8e39b"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-icon-onecolor-black.svg",
+      "role": "icon",
+      "variant": "onecolor-black",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "8a7fdf84afc51ec4588c121dcef09ee938da7efdcd66c9e7907336cc8159ad90"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-icon-onecolor-white.svg",
+      "role": "icon",
+      "variant": "onecolor-white",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "d9f47404b6736f7096887df37c586150a691af08d1a7c34148cf94472c59f61c"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-mark-dark-backed.svg",
+      "role": "mark",
+      "variant": "dark-backed",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "ebb1a2761f5254e6eb318efb33eae4dc6440f1da984581525daac29b545aea8c"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-mark-fullcolor.svg",
+      "role": "mark",
+      "variant": "fullcolor",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "e1dac40ee4dd037991f85aa45405c880b000a5600656fbde716d60aebc454392"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-mark-light-backed.svg",
+      "role": "mark",
+      "variant": "light-backed",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "64ee89f4fba0b1725d61e1075750f8fab6a8fcf75a2414581ad934ed3fd80c7b"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-mark-onecolor-black.svg",
+      "role": "mark",
+      "variant": "onecolor-black",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "07f5d873dca0977fd0bfaa535fe68e394adb788c35d856f60651743b3a547596"
+    },
+    {
+      "path": "assets/logo/svg/cryptoshield-mark-onecolor-white.svg",
+      "role": "mark",
+      "variant": "onecolor-white",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "b2aa805c6a56ab42179fd751464ed4a9a95f3360ecf0b483442ef9fb493a369b"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-dark-backed-256.png",
+      "role": "icon",
+      "variant": "dark-backed",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "sha256": "67e0ecb28d5acd4603914d69881124071e63ef3761de04c8737faa2016423793"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-dark-backed-32.png",
+      "role": "icon",
+      "variant": "dark-backed",
+      "format": "png",
+      "width": 32,
+      "height": 32,
+      "sha256": "891f9bf28a70ae9d29925ef0ed1ec994a0df703314bea674df8231e7678b34aa"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-dark-backed-512.png",
+      "role": "icon",
+      "variant": "dark-backed",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "988d7f62cd108e389812aaf1bc9fc0a182eceb4c0affeefb44e9d2980e221da3"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-dark-backed-64.png",
+      "role": "icon",
+      "variant": "dark-backed",
+      "format": "png",
+      "width": 64,
+      "height": 64,
+      "sha256": "967da1dc268e8fab05e957ae25a743fd6ef6b8450d42cc657618ef884256ec91"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-fullcolor-256.png",
+      "role": "icon",
+      "variant": "fullcolor",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "sha256": "d00e3687cf1651ca10f54f7debac01aea4ddde6d6d55c2e7e2d615b7214afa10"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-fullcolor-32.png",
+      "role": "icon",
+      "variant": "fullcolor",
+      "format": "png",
+      "width": 32,
+      "height": 32,
+      "sha256": "931bb6aacd12659f51eaa9e352028282b5ab3ed3b3d29523df1f2b90d0f58a15"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-fullcolor-512.png",
+      "role": "icon",
+      "variant": "fullcolor",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "8703cd22c8e919bcc84460d1dd5564ebbbd374909369184410210c38a1688a41"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-fullcolor-64.png",
+      "role": "icon",
+      "variant": "fullcolor",
+      "format": "png",
+      "width": 64,
+      "height": 64,
+      "sha256": "49bda2ac2c3fc07133bb87ddce4093b4ada3e7db801634931018b09734fbacf1"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-light-backed-256.png",
+      "role": "icon",
+      "variant": "light-backed",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "sha256": "f43b0e3bd2273be5dad7061ab9908a07efff875db61934c1e3376f3f9f2ba4d8"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-light-backed-32.png",
+      "role": "icon",
+      "variant": "light-backed",
+      "format": "png",
+      "width": 32,
+      "height": 32,
+      "sha256": "349ec6805ec297bd1d2e79f338ad20b9770b0ba407308059a4a7058fa1737951"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-light-backed-512.png",
+      "role": "icon",
+      "variant": "light-backed",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "bfa62e12bd0528cd49c0f5a07ad84a892b8c2b5d0c44caa0e1aa2a0389ab1830"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-light-backed-64.png",
+      "role": "icon",
+      "variant": "light-backed",
+      "format": "png",
+      "width": 64,
+      "height": 64,
+      "sha256": "b224daa6409a6b99a9655b9c25062cfdc6b47e0aaf3be0df386f767e34158492"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-onecolor-black-256.png",
+      "role": "icon",
+      "variant": "onecolor-black",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "sha256": "30c1569684df3c2537d422336b41582351b34ddbed0395cc186ccf9ccee57e53"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-onecolor-black-32.png",
+      "role": "icon",
+      "variant": "onecolor-black",
+      "format": "png",
+      "width": 32,
+      "height": 32,
+      "sha256": "4e2c316cc0a260dbdf03202ef161f280dea30455b7d8addff46c1a452d9d7e1f"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-onecolor-black-512.png",
+      "role": "icon",
+      "variant": "onecolor-black",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "2c2f0fe8c12e232b6e700d2f80132828de6cdf8ee9fba96ea72cc8bfd56d1566"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-onecolor-black-64.png",
+      "role": "icon",
+      "variant": "onecolor-black",
+      "format": "png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7afc7579b00d918440b4e810bffa1ebf518f2e1338a0037c2d0ac42150e4924d"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-onecolor-white-256.png",
+      "role": "icon",
+      "variant": "onecolor-white",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "sha256": "2eea7fe42aaa5dc461e306fe70c05e8bc5366e86eb597e812e0dfbf286f53d6a"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-onecolor-white-32.png",
+      "role": "icon",
+      "variant": "onecolor-white",
+      "format": "png",
+      "width": 32,
+      "height": 32,
+      "sha256": "027decafc3dfd3dfe653daa833de6740b97a9ca719978978c9cee648db2a9f36"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-onecolor-white-512.png",
+      "role": "icon",
+      "variant": "onecolor-white",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "7864a55a3b2e0cd8b912b0ff31b706fb4b9955e27075e5f129794bad719471d8"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-icon-onecolor-white-64.png",
+      "role": "icon",
+      "variant": "onecolor-white",
+      "format": "png",
+      "width": 64,
+      "height": 64,
+      "sha256": "c2e341919e72f8525ec0401e9855ea914b8fb2683298e02ef637b493ff26fbc4"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-dark-backed-1024.png",
+      "role": "mark",
+      "variant": "dark-backed",
+      "format": "png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "12267cf6febcfb3e4cf0f9be038f42008d2d76c9cb0e3029b9af0a34fe9a3173"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-dark-backed-2048.png",
+      "role": "mark",
+      "variant": "dark-backed",
+      "format": "png",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "38cb973d604b1d7336a68587640a0ff275ce3364da612c53d068c1be436cfd01"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-dark-backed-512.png",
+      "role": "mark",
+      "variant": "dark-backed",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "fc53276b225be774b54a8080e577accc57ecfddb0f102ef06f4497a4c2a67ec1"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-fullcolor-1024.png",
+      "role": "mark",
+      "variant": "fullcolor",
+      "format": "png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "51638e80fc5f5a21e64e0a20e9d0ae7d99ca09e893ac6e984054b29e155c9863"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-fullcolor-2048.png",
+      "role": "mark",
+      "variant": "fullcolor",
+      "format": "png",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "765e57b7621219209ae0ce2c72b4f1d817214342ef20df62319b5a6f3bbc4191"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-fullcolor-512.png",
+      "role": "mark",
+      "variant": "fullcolor",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "f772e6b5b945759eec290b931b0cfb341b83951649c292031cb344edf4e33368"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-light-backed-1024.png",
+      "role": "mark",
+      "variant": "light-backed",
+      "format": "png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "2d7be3ba176d0f2ee8a17ae1fdda97fad4cfec89861309d82c989da6ed72f29f"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-light-backed-2048.png",
+      "role": "mark",
+      "variant": "light-backed",
+      "format": "png",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "78570b5430bc8c0edb3d4f29657290a82fdfbb0b3c6fd3ab669f94aecbd97b82"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-light-backed-512.png",
+      "role": "mark",
+      "variant": "light-backed",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "7a3c578f41b87696f883670672b2729ff37cae8cda8c3dd002a4c5163d296534"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-onecolor-black-1024.png",
+      "role": "mark",
+      "variant": "onecolor-black",
+      "format": "png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "2942b7d8a243503caef546ca2bcf4b2148dc2fa96fbd70eb8efddc3142ee04fa"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-onecolor-black-2048.png",
+      "role": "mark",
+      "variant": "onecolor-black",
+      "format": "png",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "9cb705d3f415d43b5a8e87befe5e7186e11360af7b5f0fb8654d0c468c6c3aca"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-onecolor-black-512.png",
+      "role": "mark",
+      "variant": "onecolor-black",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "44f157c06fb8461df3a4f876b4b538bfcabd79c71911db8877acbc08647c7cb2"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-onecolor-white-1024.png",
+      "role": "mark",
+      "variant": "onecolor-white",
+      "format": "png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "8808515ea227abd8c20a7591e059977801027df0d471ca4706d3896c99c9826e"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-onecolor-white-2048.png",
+      "role": "mark",
+      "variant": "onecolor-white",
+      "format": "png",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d3b43be12070e019dfd7e53be6aa91ee232e32cf7b530032c13ada7ca90af3e3"
+    },
+    {
+      "path": "assets/logo/png/cryptoshield-mark-onecolor-white-512.png",
+      "role": "mark",
+      "variant": "onecolor-white",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "e6295c91fb9cbf4f8851cb9bde3331ae740bc02557e3b75d2021492053f1cbbf"
+    },
+    {
+      "path": "assets/logo/launch/cryptoshield-github-social-preview-1280x640.png",
+      "role": "launch-graphic",
+      "variant": null,
+      "format": "png",
+      "width": 1280,
+      "height": 640,
+      "sha256": "7c72bae170421b00e2b814762314924fe32342328bd784dadbe7fff8eca25c89"
+    },
+    {
+      "path": "assets/logo/launch/cryptoshield-launch-1080x1350.png",
+      "role": "launch-graphic",
+      "variant": null,
+      "format": "png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "6c2ce0f5c9211622bbf854f1043527d73618cc57881234b426bd8313486f925f"
+    },
+    {
+      "path": "assets/logo/launch/cryptoshield-launch-1080x1350@2x.png",
+      "role": "launch-graphic",
+      "variant": null,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "sha256": "c120e599b0947a709f37504d48d1990a06744e5a050335d865ba3c3402b5bf48"
+    }
+  ]
+}

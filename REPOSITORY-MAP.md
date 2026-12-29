@@ -45,6 +45,7 @@ Every Markdown page is listed below, including historical records and review pro
 | [CSI CryptoSHIELD v2.0.0](README.md) | guidance |
 | [Repository map](REPOSITORY-MAP.md) | guidance |
 | [Asset status](assets/README.md) | guidance |
+| [CryptoSHIELD logo and usage guide](assets/logo/README.md) | guidance |
 | [Intelligence case library](intelligence/README.md) | guidance |
 | [Intelligence report template](intelligence/TEMPLATE.md) | template |
 | [CSI-CASE-008: Anthropic agentic espionage disclosure: adjacent example](intelligence/reports/anthropic-agent-misuse.md) | guidance |

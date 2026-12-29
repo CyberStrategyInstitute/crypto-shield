@@ -10,6 +10,8 @@
   "entry_points": {
     "human": "REPOSITORY-MAP.md",
     "automation": "AUTOMATION.md",
+    "logo_guide": "assets/logo/README.md",
+    "logo_manifest": "assets/logo/manifest.json",
     "registry": "taxonomy/registry.json",
     "cases": "intelligence/case-register.json"
   },
@@ -122,6 +124,11 @@
     {
       "path": "assets/README.md",
       "title": "Asset status",
+      "content_type": "guidance"
+    },
+    {
+      "path": "assets/logo/README.md",
+      "title": "CryptoSHIELD logo and usage guide",
       "content_type": "guidance"
     },
     {

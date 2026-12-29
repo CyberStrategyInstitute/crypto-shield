@@ -17,6 +17,10 @@ Start with [metadata/repository-index.json](metadata/repository-index.json). Its
 | Material v2.0 changes | [FRAMEWORK-UPDATE.md](FRAMEWORK-UPDATE.md) |
 | Discovery paths and control change labels | [repository index](metadata/repository-index.json), generated from domain tables and the documented comparison |
 
+## Logo and brand assets
+
+Read the [logo usage guide](assets/logo/README.md) and [asset manifest](assets/logo/manifest.json) when describing or using CryptoSHIELD. Select supplied artwork by role, variant, dimensions, and format; preserve identity, attribution, alt text, and endorsement boundaries. The logo manifest versions asset discovery independently of the framework.
+
 ## Reading rules
 
 - Preserve stable control and threat IDs. Resolve paths relative to the containing document, or the repository root for the JSON discovery index.
