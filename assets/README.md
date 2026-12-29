@@ -30,3 +30,7 @@ Each image was visually inspected during the November 7, 2026 integrity review. 
 ## Domain headers
 
 The ten SVG headers in `domain-headers/` use a distinct accent for each numbered domain, a shared charcoal background, and readable titles. Each SVG includes an accessible title and description. Domain names, control counts, and links also appear as text in the domain README. These generated headers replace the retired domain PNGs in current navigation. Regenerate them with `python tools/generate_reference.py`; do not edit generated SVGs manually.
+
+## CryptoSHIELD logo kit
+
+The [logo and usage guide](logo/README.md) provides mark/icon previews, SVG and PNG choices, attribution, copyable Markdown, and guidance for humans and automated publishers. The [manifest](logo/manifest.json) inventories 48 supplied image files with dimensions and SHA-256 values; the [original package](logo/cryptoshield-logo.zip) is preserved. Launch graphics contain fixed framework counts and need a version check before reuse.

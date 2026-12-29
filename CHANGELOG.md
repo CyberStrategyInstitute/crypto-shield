@@ -4,6 +4,14 @@
 [Home](README.md) | [All pages](REPOSITORY-MAP.md) | [Domains](README.md#domains-and-control-counts) | [v2.0 changes](FRAMEWORK-UPDATE.md) | [Machine-readable index](metadata/repository-index.json) | [Automation guide](AUTOMATION.md)
 <!-- navigation:end -->
 
+## Logo kit and usage guide
+
+- Add the maintainer-supplied logo package unchanged: 45 SVG/PNG logo variants and three launch graphics, plus the original ZIP.
+- Add an illustrated Markdown usage guide with format/background selection, attribution, copyable examples, and agent instructions.
+- Add a machine-readable manifest with asset roles, dimensions, paths, and SHA-256 checksums.
+- Link the guide from the README, asset register, automation guide, and generated discovery index.
+- Preserve framework version 2.0.0 and the existing license.
+
 ## Domain navigation and discovery update
 
 - Add ten distinct, accessible SVG domain headers with generated counts and colored NEW/UPDATED/RETAINED control labels.
